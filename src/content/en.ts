@@ -50,7 +50,7 @@ export const en: Content = {
     intro: "a developer since 2020 who started in front-end and now works full-stack. I start with why, then I build it.",
     photoAlt: "Portrait of Daniel Malmgren de Oliveira",
     employmentLink: "or book a call about a role →",
-    stack: sv.hero.stack,
+    stack: [...sv.hero.stack.slice(0, -1), "Databases"],
     stackLabel: "Stack",
     stackLink: "All skills",
   },
@@ -71,7 +71,7 @@ export const en: Content = {
     },
     projects: {
       heading: "Projects & collaborations",
-      text: "For smaller companies that need something built, fixed or improved – from fuzzy idea to working MVP, or making what you already have work better.",
+      text: "For smaller companies that need something built, fixed or improved – from fuzzy idea to a first working version, or making what you already have work better.",
       stepsHeading: "How it works",
       steps: [
         { title: "Short call, 15 min.", text: "You tell me about the problem – I ask why and for whom." },
@@ -125,7 +125,7 @@ export const en: Content = {
       period: "Apr – Jun 2025",
       kind: "Volunteer",
       summary:
-        "Contributed to the MVP of a non-profit gamified platform: a Next.js API with PostgreSQL and a React Native mobile app.",
+        "Contributed to the first version of a non-profit gamified platform: a Next.js API with PostgreSQL and a React Native mobile app.",
     },
     {
       ...base["skilledup"],

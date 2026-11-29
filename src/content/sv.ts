@@ -45,7 +45,7 @@ export const sv: Content = {
     intro: "utvecklare sedan 2020, som började i frontend och nu jobbar fullstack. Jag börjar med varför, sen bygger jag det.",
     photoAlt: "Porträtt av Daniel Malmgren de Oliveira",
     employmentLink: "eller boka samtal om anställning →",
-    stack: ["C#", ".NET", "TypeScript", "React", "Vue", "Angular", "Next.js", "SQL Server"],
+    stack: ["C#", ".NET", "TypeScript", "React", "Vue", "Angular", "Next.js", "Databaser"],
     stackLabel: "Stack",
     stackLink: "Alla färdigheter",
   },
@@ -66,7 +66,7 @@ export const sv: Content = {
     },
     projects: {
       heading: "Projekt & samarbeten",
-      text: "För mindre företag som behöver något byggt, fixat eller förbättrat – från luddig idé till fungerande MVP, eller att få det ni redan har att fungera bättre.",
+      text: "För mindre företag som behöver något byggt, fixat eller förbättrat – från luddig idé till en första fungerande version, eller att få det ni redan har att fungera bättre.",
       stepsHeading: "Så funkar det",
       steps: [
         { title: "Kort samtal, 15 min.", text: "Du berättar om problemet – jag frågar varför och för vem." },
@@ -135,7 +135,7 @@ export const sv: Content = {
       period: "apr – jun 2025",
       kind: "Volontär",
       summary:
-        "Bidrog till MVP för en ideell gamifierad lösning: API i Next.js med PostgreSQL och mobilapp i React Native.",
+        "Bidrog till den första versionen av en ideell gamifierad lösning: API i Next.js med PostgreSQL och mobilapp i React Native.",
       stack: ["Next.js", "PostgreSQL", "React Native", "Expo", "TypeScript", "Tailwind"],
     },
     {
