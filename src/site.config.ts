@@ -16,9 +16,8 @@ export const siteConfig = {
   },
 
   // One CV per language; replace the files in public/cv/ to update them.
-  cv: { sv: "/cv/DMO_CV_se.pdf", en: "/cv/DMO_CV_en.pdf" },
+  cv: { sv: "/cv/CV_DMO_se.pdf", en: "/cv/CV_DMO_en.pdf" },
 
   linkedin: "https://www.linkedin.com/in/daniel-malmgren-de-oliveira",
   github: "https://github.com/therealdanmalmx",
-  sourceRepo: "https://github.com/therealdanmalmx/danmalm-se",
 } as const;
