@@ -86,7 +86,7 @@ export const sv: Content = {
       place: "Borås",
       period: "dec 2026 – maj 2027",
       kind: "LIA",
-      summary: "Pågående LIA med fokus på C# och .NET.",
+      summary: "Pågående LIA: backendutveckling i .NET, felsökning och analys av driftstörningar samt testning och kodkvalitet för en stor europeisk e-handelskjedja.",
       stack: ["C#", ".NET", "Entity Framework", "LINQ", "Azure DevOps", "Claude Code"],
     },
     {

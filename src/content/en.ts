@@ -89,7 +89,7 @@ export const en: Content = {
       title: "Back-end developer",
       period: "Dec 2026 – May 2027",
       kind: "Internship",
-      summary: "Ongoing internship focused on C# and .NET.",
+      summary: "Ongoing internship: back-end development in .NET, troubleshooting and incident analysis, plus testing and code quality for a major European e-commerce retailer.",
     },
     {
       ...base["centiro-deltid"],
