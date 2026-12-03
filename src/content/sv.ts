@@ -373,7 +373,7 @@ export const sv: Content = {
       { name: "Next.js" },
       { name: "Nuxt" },
       { name: "REST" },
-      { name: "Claude Code" },
+      { name: "Claude Code", context: "YH och egna projekt" },
       { name: "GitHub Copilot", context: "YH och egna projekt" },
     ],
     experienced: [

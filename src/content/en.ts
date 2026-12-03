@@ -305,7 +305,7 @@ export const en: Content = {
 
   skills: {
     daily: sv.skills.daily.map((s) =>
-      s.name === "GitHub Copilot" ? { ...s, context: "YH programme and personal projects" } : s,
+      s.context === "YH och egna projekt" ? { ...s, context: "YH programme and personal projects" } : s,
     ),
     experienced: sv.skills.experienced.map((s) =>
       s.context === "Egna projekt" ? { ...s, context: "Personal projects" } : s,

@@ -53,7 +53,7 @@ export type Skill = {
   match?: string[];
   // Used at every workplace, without listing it in each stack.
   everywhere?: boolean;
-  // Shown instead of the company list when no workplace stack includes the skill.
+  // Shown after the company list, or alone when no workplace stack includes the skill.
   context?: string;
   note?: string;
 };

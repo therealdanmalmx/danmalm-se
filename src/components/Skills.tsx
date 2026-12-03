@@ -33,7 +33,7 @@ function SkillList({
                 {skill.name}
                 {skill.note && <span className="block text-sm text-accent">{skill.note}</span>}
               </dt>
-              <dd className="text-sm leading-relaxed text-muted">{places.length > 0 ? places.join(", ") : skill.context}</dd>
+              <dd className="text-sm leading-relaxed text-muted">{[...places, skill.context].filter(Boolean).join(", ")}</dd>
             </div>
           );
         })}
