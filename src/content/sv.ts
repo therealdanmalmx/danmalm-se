@@ -87,7 +87,7 @@ export const sv: Content = {
       period: "dec 2026 – maj 2027",
       kind: "LIA",
       summary: "Pågående LIA: backendutveckling i .NET, felsökning och analys av driftstörningar samt testning och kodkvalitet för en stor europeisk e-handelskjedja.",
-      stack: ["C#", ".NET", "Entity Framework", "LINQ", "Azure DevOps", "Claude Code"],
+      stack: ["C#", ".NET", "Entity Framework", "LINQ", "SQL Server", "Azure DevOps", "Claude Code"],
     },
     {
       id: "centiro-deltid",
