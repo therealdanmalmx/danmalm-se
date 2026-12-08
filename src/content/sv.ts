@@ -170,7 +170,7 @@ export const sv: Content = {
         "Interna verktyg och kunduppdrag med mätbar affärsnytta – bland annat ett onboardingverktyg som sparar över 10 timmar per nyanställd.",
       details: [
         "Vidareutvecklade en kundportal för en svensk myndighet – komponenter, funktioner och prestanda i Vue och TypeScript, samt API:er i .NET.",
-        "Var med och byggde ett internt onboardingverktyg för Consid med inloggning, status per steg och filtrering.",
+        "Var med och byggde ett internt onboardingverktyg för Consids HR och konsultchefer, med inloggning, status per steg och filtrering.",
         "Kunduppdrag: en egenbyggd digital årsredovisning ersatte en extern tjänst – produktionskostnaden nästan halverades.",
         "Moderniserade ett kundanpassat CMS med återanvändbara komponenter.",
         "Bidrog till en konsultmatchningsportal med registrering, dashboards och avancerad sökning.",
@@ -269,9 +269,9 @@ export const sv: Content = {
         problem:
           "Onboardingen av runt 100 nyanställda om året sköttes med checklistor, mejl och kalkylark. HR fick lägga mycket tid på att hålla ihop allt och jaga status.",
         solution:
-          "I ett team byggde vi ett webbverktyg där varje nyanställd har en egen onboardingplan, med inloggning, status per steg och filtrering.",
+          "I ett team byggde vi ett webbverktyg där HR och konsultchefer loggar in och följer varje nyanställds onboardingplan, med status per steg och filtrering.",
         result:
-          "HR ser direkt var varje person befinner sig. Verktyget ersatte den manuella processen helt.",
+          "HR och konsultchefer ser direkt var varje person befinner sig. Verktyget ersatte den manuella processen helt.",
       },
       role: "Utvecklare i teamet – med och valde teknik och utvecklade verktyget i React och Next.js.",
       stack: ["React", "Next.js", "TypeScript", "Tailwind"],

@@ -151,7 +151,7 @@ export const en: Content = {
         "Internal tools and client projects with measurable business value – including an onboarding tool that saves over 10 hours per new hire.",
       details: [
         "Developed a customer portal for a Swedish government agency – components, features and performance in Vue and TypeScript, plus APIs in .NET.",
-        "Helped build an internal onboarding tool for Consid with sign-in, status per step and filtering.",
+        "Helped build an internal onboarding tool for Consid's HR and consultant managers, with sign-in, status per step and filtering.",
         "Client project: an in-house digital annual report replaced an external service – production costs nearly halved.",
         "Modernised a custom CMS with reusable components.",
         "Contributed to a consultant-matching portal with sign-up, dashboards and advanced search.",
@@ -230,9 +230,9 @@ export const en: Content = {
         problem:
           "Onboarding around 100 new hires a year was handled with checklists, emails and spreadsheets. HR spent a lot of time keeping it all together and chasing status.",
         solution:
-          "As part of a team, we built a web tool where every new hire has their own onboarding plan, with sign-in, status per step and filtering.",
+          "As part of a team, we built a web tool where HR and consultant managers sign in and follow each new hire's onboarding plan, with status per step and filtering.",
         result:
-          "HR can see at a glance where each person stands. The tool replaced the manual process entirely.",
+          "HR and consultant managers can see at a glance where each person stands. The tool replaced the manual process entirely.",
       },
       role: "Developer in the team – helped choose the tech and developed the tool in React and Next.js.",
     },
